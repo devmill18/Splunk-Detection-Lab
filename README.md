@@ -18,4 +18,4 @@ Detect a simulated brute force attack and automate the case note.
 ![Attack simulation](brute-force-sim.png
 
 ## What I learned
-I built a SOC lab using Kali and Windows virtual machines and collected Windows Security logs using Splunk. I emualted failed logins and found the logins using EventCode 4625, while included the targeted account and the IP Address. Python was also used to create a case note. I also did some troubleshooting with netowrking and firewall issues as well.
+I built a SOC lab using Kali and Windows virtual machines and collected Windows Security logs using Splunk. I emulated failed logins and found the logins using Event Code 4625, while including the targeted account and the IP Address. Python was also used to create a case note. I also did some troubleshooting with networking and firewall issues as well.
